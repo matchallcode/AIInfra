@@ -2819,7 +2819,7 @@ def colab_launch_cmd(
         help="Pinned Colab CUDA dependency YAML.",
     ),
     repo_url: str = typer.Option(
-        "https://github.com/Maximora-byte/AIInfra.git",
+        "https://github.com/matchallcode/AIInfra.git",
         "--repo-url",
         help="Git repository URL cloned on the Colab VM.",
     ),
