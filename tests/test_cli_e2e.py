@@ -627,7 +627,7 @@ def test_cli_generate_notebook_check_and_colab_launch_dry_run(tmp_path: Path) ->
     assert cmds[1] == ["colab", "drivemount", "-s", "qwen38-dryrun", "/content/drive"]
     assert cmds[2] == ["colab", "install", "-s", "qwen38-dryrun", *expected_pins]
     assert cmds[3][:4] == ["colab", "exec", "-s", "qwen38-dryrun"]
-    assert "AIINFRA_REPO_URL=https://github.com/Maximora-byte/AIInfra.git" in cmds[3]
+    assert "AIINFRA_REPO_URL=https://github.com/matchallcode/AIInfra.git" in cmds[3]
     assert any(part.startswith("AIINFRA_GIT_COMMIT=") for part in cmds[3])
     assert "AIINFRA_WORK_DIR=/content/work" in cmds[3]
     assert "AIINFRA_CMD" in launch_payload["exec_stdin"]
